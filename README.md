@@ -6,7 +6,7 @@
 
 ## 游戏演示
 
-> 演示视频待补充。
+https://github.com/user-attachments/assets/047bb1d3-73b7-4777-84cc-fb33860cf1b1
 
 ## 游戏玩法
 
